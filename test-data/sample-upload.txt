@@ -1,0 +1,5 @@
+This is a sample file for Playwright UI automation.
+
+Assignment: Automate UI Actions
+Application: DemoQA
+Purpose: File Upload Testing
